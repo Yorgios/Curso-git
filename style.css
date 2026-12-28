@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    color-scheme: dark;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: #1d2127;
+    color: #f5f7fa;
+    font-family: "Overpass Mono", monospace;
+}
+
+body > div:first-child {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem max(1.5rem, calc((100% - 800px) / 2));
+    border-bottom: 1px solid #30363d;
+}
+
+body > div:first-child img {
+    width: 72px;
+    height: auto;
+}
+
+body > div:first-child h1 {
+    margin: 0;
+    font-size: clamp(1.35rem, 3vw, 2rem);
+}
+
+.container {
+    width: min(800px, calc(100% - 3rem));
+    margin: 2.5rem auto;
+}
+
+.container h3 {
+    margin: 0 0 1rem;
+    color: #adb5bd;
+}
+
+.post {
+    padding: 1.5rem;
+    background: #252a31;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+}
+
+.post h4 {
+    margin-top: 0;
+}
+
+.post p {
+    line-height: 1.6;
+}
+
+.post p span {
+    color: #58a6ff;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    body > div:first-child {
+        padding-inline: 1.25rem;
+    }
+
+    .container {
+        width: calc(100% - 2rem);
+        margin-block: 1.5rem;
+    }
+
+    body > div:first-child img {
+        width: 56px;
+    }
+}
